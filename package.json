@@ -1,0 +1,16 @@
+{
+  "name": "velure-artifacts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": "./src/registry.mjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "velure-core": "git+https://github.com/computevelure/velure-core.git#53a9d3944e170ad5f31030e4b22758d2a515146f"
+  }
+}
